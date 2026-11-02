@@ -128,7 +128,7 @@ export default function TributePage() {
 
       {/* Biography */}
       <section id="biography" className="max-w-5xl mx-auto px-6 py-12"  data-aos="fade-up">
-        <h2 className="font-cinzel text-3xl mb-6 ">The Journey of Sododo</h2>
+        <h2 className="font-cinzel text-3xl mb-6 mt-2 ">The Journey of Sododo</h2>
         <div className="grid md:grid-cols-[2fr,1fr] gap-10">
           <div className="space-y-4">
             <p>
@@ -148,7 +148,7 @@ export default function TributePage() {
   </p>
 
 <p>A pillar of leadership, he served as the <strong> Pioneer Chief Imam </strong> of many mosques and renowned institutions including Alausa Secretariat Central Mosque, Murhi International Mosque, 
-Abibatu Mogaji Cetral Mosque Alausa, and Bintin Laye Central Mosque. 
+Abibatu Mogaji Central Mosque Alausa, and Bintin Laye Central Mosque. 
     His spiritual authority extended far beyond Lagos, leading numerous State Central Mosques across Nigeria and presiding over congregations throughout Africa and the international community.
      </p>
 
