@@ -425,20 +425,20 @@ Abibatu Mogaji Central Mosque Alausa, and Bintin Laye Central Mosque.
             <div className="shrink-0 w-80">
             <img
               src="/assets/sododoUSA.jpg"
-              alt="Imam Sododo in USA 2022/23"
+              alt="Imam Sododo in USA 2002/03"
               className="w-full h-62.5 object-cover rounded shadow"
             />
-            <p className="text-center mt-2">Imam Sododo in USA 2022/23</p>
+            <p className="text-center mt-2">Imam Sododo in USA 2002/03</p>
           </div>
 
 
   <div className="shrink-0 w-80">
             <img
               src="/assets/jb_sododo2.jpg"
-              alt="Imam Sododo in USA 2022/23"
+              alt="Imam Sododo in USA 2002/03"
               className="w-full h-62.5 object-cover rounded shadow"
             />
-            <p className="text-center mt-2">Imam Sododo in USA 2022/23</p>
+            <p className="text-center mt-2">Imam Sododo in USA 2002/03</p>
           </div>
 
 
