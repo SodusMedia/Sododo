@@ -114,7 +114,7 @@ export default function TributePage() {
           </span>
         </div>
         {/* Image right with gradient overlay */}
-    <div className="flex justify-center items-center p-6">
+    <div className="flex justify-center items-center p-6 sm:mb-4">
   <div className="rounded-xl overflow-hidden shadow-2xl border border-gray-200">
     <img
       src="/assets/sododo_hero1.png"
@@ -128,31 +128,33 @@ export default function TributePage() {
 
       {/* Biography */}
       <section id="biography" className="max-w-5xl mx-auto px-6 py-12"  data-aos="fade-up">
-        <h2 className="font-cinzel text-3xl mb-6">The Journey of Sododo</h2>
+        <h2 className="font-cinzel text-3xl mb-6 ">The Journey of Sododo</h2>
         <div className="grid md:grid-cols-[2fr,1fr] gap-10">
           <div className="space-y-4">
             <p>
               Born on June 12, 1942, to the Odigbo Family in Ikare Akoko, Ondo
-              State, <strong>Alhaji J.B. Sododo</strong> was destined for a life
+              State, Nigeria <strong>Alhaji J.B. Sododo</strong> was destined for a life
               of spiritual service. His nickname, <em>"Sododo"</em> — He Who
               Speaks the Truth, was given by his tutor, Late Sheikh Nojimudeen
-              Alkuburah (RTA) and popularized by his other tutor Late Sheik Adam
+              Alkuburah (RTA) and popularized by one of the world renowned Islamic scholars, 
+              his teacher and mentor Late Sheik Adam
               Abdullah Al-Ilory (RTA). It became the guiding principle of his
               life.
             </p>
                <p>
-    His academic excellence took him from <strong>Markaz Agege</strong> to the world-renowned 
-    <strong>Al-Azhar University in Cairo</strong>, Egypt, where he graduated in 1986. An international scholar and pioneer, 
+    His academic excellence took him from <strong>Markazu’t-ta’limi’1-Arabi al-Islami Agege, Lagos</strong> to the world-renowned 
+    <strong> Al-Azhar University in Cairo, Egypt</strong>, where he graduated in 1987. An international scholar and pioneer, 
     he was the first to introduce the Morikazi style of Quranic recitation on Nigerian radio and television and a teacher to icons like the late Alhaja Kudirat Abiola.
   </p>
 
-<p>A pillar of leadership, he served as the Pioneer Chief Imam of renowned institutions including Murhi International Mosque and Bintin Laye Central Mosque. 
+<p>A pillar of leadership, he served as the <strong> Pioneer Chief Imam </strong> of many mosques and renowned institutions including Alausa Secretariat Central Mosque, Murhi International Mosque, 
+Abibatu Mogaji Cetral Mosque Alausa, and Bintin Laye Central Mosque. 
     His spiritual authority extended far beyond Lagos, leading numerous State Central Mosques across Nigeria and presiding over congregations throughout Africa and the international community.
      </p>
 
     <p>His mission was truly global; he traveled the world extensively, spreading knowledge from neighbouring countries 
     like <strong>Benin Republic, Togo, and Ghana </strong>, across the African continent  <strong>(Ethiopia, Ivory Coast, etc)</strong> to 
-    <strong>Europe, Asia, and North America</strong>. He was a man without borders, fueled by faith and an 
+    <strong> Europe, Asia, and North America</strong>. He was a man without borders, fueled by faith and an 
     unwavering commitment to truth.
 </p>
           </div>
@@ -173,6 +175,8 @@ export default function TributePage() {
         </div>
       </section>
 
+      
+
     {/* Leadership */}
 <section id="leadership" className="bg-gray-100 py-12"  data-aos="fade-right">
   <h2 className="font-cinzel text-3xl text-center mb-8">A Continuing Legacy </h2>
@@ -186,7 +190,7 @@ export default function TributePage() {
       <div className="md:w-1/2">
         <img
           src="/assets/selim-sododo.jpg"
-          alt="Alhaji Selim Sododo"
+          alt="Alhaji Selim Sododo with father"
           className="w-full h-100 object-cover"
         />
       </div>
@@ -206,7 +210,11 @@ export default function TributePage() {
         </div>
 
         <h3 className="font-cinzel text-emerald text-2xl mb-2">Alhaji Selim Sododo</h3>
-        <p className="text-sm mb-4">Successor & Current Chief Imam at Bintin Laye Central Mosque and Lagos State House</p>
+ <p className="text-sm mb-4">
+  Successor to his father's legacy and the current Chief Imam of Bintin Laye Central Mosque, 
+  providing spiritual guidance across diverse religious and community engagements, 
+  including service to Lagos State institutions.
+</p>
         <p className="text-gray-700 leading-relaxed">
           Carrying forward the vision of his father, <strong>Alhaji J.B. Sododo</strong>, 
           Selim Sododo continues the mission of truth, faith, and scholarship. 
@@ -314,17 +322,7 @@ export default function TributePage() {
             <p className="text-center mt-2">Imam Sododo with MKO Abiola</p>
           </div>
 
-          <div className="shrink-0 w-80">
-            <img
-              src="/assets/sododoUSA.jpg"
-              alt="Imam Sododo in USA 2022-23"
-              className="w-full h-62.5 object-cover rounded shadow"
-            />
-            <p className="text-center mt-2">Imam Sododo in USA 2022-23</p>
-          </div>
-
-         
-
+        
              <div className="shrink-0 w-80">
            <img 
            src="/assets/sododo_ikare2.jpg" 
@@ -423,6 +421,26 @@ export default function TributePage() {
             />
             <p className="text-center mt-2">Imam Sododo's memories</p>
           </div>
+
+            <div className="shrink-0 w-80">
+            <img
+              src="/assets/sododoUSA.jpg"
+              alt="Imam Sododo in USA 2022/23"
+              className="w-full h-62.5 object-cover rounded shadow"
+            />
+            <p className="text-center mt-2">Imam Sododo in USA 2022/23</p>
+          </div>
+
+
+  <div className="shrink-0 w-80">
+            <img
+              src="/assets/jb_sododo2.jpg"
+              alt="Imam Sododo in USA 2022/23"
+              className="w-full h-62.5 object-cover rounded shadow"
+            />
+            <p className="text-center mt-2">Imam Sododo in USA 2022/23</p>
+          </div>
+
 
              <div className="shrink-0 w-80">
             <img
