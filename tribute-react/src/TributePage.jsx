@@ -160,7 +160,7 @@ Abibatu Mogaji Central Mosque Alausa, and Bintin Laye Central Mosque.
           </div>
           <div className="space-y-6" >
             <div className="bg-white p-6 border-l-4 border-gold shadow text-center">
-              <strong className="block text-2xl text-emerald">35+</strong>
+              <strong className="block text-2xl text-emerald">36+</strong>
               <span className="uppercase tracking-wide text-sm">Hajj & Umrah Journeys</span>
             </div>
             <div className="bg-white p-6 border-l-4 border-gold shadow text-center">
